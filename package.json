@@ -1,0 +1,12 @@
+{
+  "name": "brass-birmingham-3d",
+  "version": "1.0.0",
+  "description": "Brass: Birmingham 3D multijugador en español (Three.js + Node.js SSE)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

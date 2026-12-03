@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: brass-birmingham-3d
+    runtime: node
+    plan: free
+    buildCommand: "echo Sin dependencias externas"
+    startCommand: "node server.js"
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production

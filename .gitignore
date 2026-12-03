@@ -1,0 +1,9 @@
+node_modules/
+e2e/node_modules/
+e2e/*.png
+rooms-state.json
+*.log
+.DS_Store
+Thumbs.db
+screenshots/capture.js
+progress.md
